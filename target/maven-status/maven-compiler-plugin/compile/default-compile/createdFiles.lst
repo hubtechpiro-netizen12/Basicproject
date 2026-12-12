@@ -1,0 +1,4 @@
+com\real\entity\Student.class
+com\real\controller\StudentController.class
+com\real\dao\StudentDao.class
+com\real\helper\FactoryProduct.class
